@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Mouse Wireless",
+    "price": 150000,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=700&q=80",
+    "stock": 10,
+    "description": "Mouse wireless nyaman untuk kerja, belajar, dan browsing setiap hari."
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 650000,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=80",
+    "stock": 5,
+    "description": "Keyboard mekanik ringkas dengan tombol responsif dan lampu backlight."
+  },
+  {
+    "id": 3,
+    "name": "USB-C Hub",
+    "price": 275000,
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=700&q=80",
+    "stock": 15,
+    "description": "Hub praktis untuk menambah port HDMI, USB, dan kartu memori."
+  },
+  {
+    "id": 4,
+    "name": "Laptop Stand",
+    "price": 220000,
+    "image": "https://images.unsplash.com/photo-1616627451515-cbc80eaae922?auto=format&fit=crop&w=700&q=80",
+    "stock": 10,
+    "description": "Stand laptop kokoh untuk posisi kerja yang lebih rapi dan ergonomis."
+  },
+  {
+    "id": 5,
+    "name": "Noise Cancelling Headset",
+    "price": 890000,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80",
+    "stock": 5,
+    "description": "Headset nyaman dengan audio jernih untuk meeting dan hiburan."
+  },
+  {
+    "id": 6,
+    "name": "Webcam Full HD",
+    "price": 430000,
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=700&q=80",
+    "stock": 10,
+    "description": "Webcam 1080p untuk kelas online, live meeting, dan video call."
+  }
+]
